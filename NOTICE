@@ -1,0 +1,10 @@
+SkeleCap-open
+Copyright 2026 MyBotsAi, LLC
+
+Our own code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Built with DINOv3.
+
+Model weights released from this project are derived from Meta's DINOv3 and are distributed under the DINOv3 License,
+a copy of which is in LICENSE-DINOv3.md. Check https://ai.meta.com/resources/models-and-libraries/dinov3-license for the
+current terms before redistributing weights.

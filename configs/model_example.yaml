@@ -1,0 +1,4 @@
+# Example model settings (no data paths). Values mirror the reference setup described in MODEL_CARD.md.
+backbone: dinov3-l      # DINOv3 ViT-L/16
+crop_wh: [384, 512]     # width x height of the label / SimCC frame
+split: 2.0              # SimCC bins per pixel
